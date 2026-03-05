@@ -439,4 +439,4 @@ async def profile(ctx, member: discord.Member = None):
     await ctx.send(embed=embed)
 
 # Run the bot (replace with your token)
-# bot.run("YOUR_BOT_TOKEN_HERE")
+# bot.run("MTQ3ODk4NDY5MTU2NTQ2MTUyNg.GMXPsz.c1QQ0H1G7ZbvvsKNgeMJqf92JicXVG0bbgC0qQ")
